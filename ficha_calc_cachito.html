@@ -122,11 +122,12 @@ body{font-family:'DM Sans',system-ui,sans-serif;background:var(--crema);color:va
 </head>
 <body><div class="page">
 
-<div class="d-header"><span class="d-header-emoji">🥐</span><div class="d-header-title">Masa Cachito y Derivados</div><div class="d-header-sub">Cachito · Mini Jamón · Jamón · Mini Queso Tocineta · Queso Tocineta · Sin premezclas</div><div class="d-header-tags"><span class="d-htag">Base 1.000 g</span><span class="d-htag">Panadería</span><span class="d-htag">5 productos</span></div></div>
+<div class="d-header"><span class="d-header-emoji">🥐</span><div class="d-header-title">Masa Cachito y Derivados</div><div class="d-header-sub">Cachito · Mini Jamón · Jamón Mediano · Jamón · Mini Queso Tocineta · Queso Tocineta · Sin premezclas</div><div class="d-header-tags"><span class="d-htag">Base 1.000 g</span><span class="d-htag">Panadería</span><span class="d-htag">6 productos</span></div></div>
 <div class="d-card"><div class="d-card-title">Pesos de masa por producto</div>
 <table class="d-ing-table"><thead><tr><th>Producto</th><th class="r">Masa cruda</th><th>Empaque</th></tr></thead><tbody>
 <tr><td>Cachito</td><td class="r">105 g</td><td style="font-size:12px;color:var(--sub)">1 ud</td></tr>
 <tr><td>Mini Jamón</td><td class="r">145 g</td><td style="font-size:12px;color:var(--sub)">1 ud</td></tr>
+<tr><td>Jamón Mediano</td><td class="r">400 g</td><td style="font-size:12px;color:var(--sub)">1 ud</td></tr>
 <tr><td>Jamón</td><td class="r">550 g</td><td style="font-size:12px;color:var(--sub)">1 ud</td></tr>
 <tr><td>Mini Queso Tocineta</td><td class="r">165 g</td><td style="font-size:12px;color:var(--sub)">1 ud</td></tr>
 <tr><td>Queso Tocineta</td><td class="r">330 g</td><td style="font-size:12px;color:var(--sub)">1 ud</td></tr>
@@ -134,6 +135,7 @@ body{font-family:'DM Sans',system-ui,sans-serif;background:var(--crema);color:va
 <div class="d-card"><div class="d-card-title">Calculadora — por unidades</div>
 <div class="d-calc-item"><div class="d-calc-info"><div class="d-calc-name">Cachito</div><div class="d-calc-peso">105 g por unidad</div></div><div class="d-qty"><button class="d-qty-btn" onclick="ck('ca',-1)">−</button><input type="number" class="d-qty-num" id="q-ca" value="0" min="0" style="width:52px;height:38px;border:1.5px solid var(--borde);border-radius:8px;text-align:center;font-size:18px;font-weight:700;font-family:inherit;background:white;outline:none;color:var(--texto)" oninput="syncInput(this,'ca')"><button class="d-qty-btn" onclick="ck('ca',1)">+</button></div></div>
 <div class="d-calc-item"><div class="d-calc-info"><div class="d-calc-name">Mini Jamón</div><div class="d-calc-peso">145 g por unidad</div></div><div class="d-qty"><button class="d-qty-btn" onclick="ck('mj',-1)">−</button><input type="number" class="d-qty-num" id="q-mj" value="0" min="0" style="width:52px;height:38px;border:1.5px solid var(--borde);border-radius:8px;text-align:center;font-size:18px;font-weight:700;font-family:inherit;background:white;outline:none;color:var(--texto)" oninput="syncInput(this,'mj')"><button class="d-qty-btn" onclick="ck('mj',1)">+</button></div></div>
+<div class="d-calc-item"><div class="d-calc-info"><div class="d-calc-name">Jamón Mediano</div><div class="d-calc-peso">400 g por unidad</div></div><div class="d-qty"><button class="d-qty-btn" onclick="ck('jm',-1)">−</button><input type="number" class="d-qty-num" id="q-jm" value="0" min="0" style="width:52px;height:38px;border:1.5px solid var(--borde);border-radius:8px;text-align:center;font-size:18px;font-weight:700;font-family:inherit;background:white;outline:none;color:var(--texto)" oninput="syncInput(this,'jm')"><button class="d-qty-btn" onclick="ck('jm',1)">+</button></div></div>
 <div class="d-calc-item"><div class="d-calc-info"><div class="d-calc-name">Jamón</div><div class="d-calc-peso">550 g por unidad</div></div><div class="d-qty"><button class="d-qty-btn" onclick="ck('ja',-1)">−</button><input type="number" class="d-qty-num" id="q-ja" value="0" min="0" style="width:52px;height:38px;border:1.5px solid var(--borde);border-radius:8px;text-align:center;font-size:18px;font-weight:700;font-family:inherit;background:white;outline:none;color:var(--texto)" oninput="syncInput(this,'ja')"><button class="d-qty-btn" onclick="ck('ja',1)">+</button></div></div>
 <div class="d-calc-item"><div class="d-calc-info"><div class="d-calc-name">Mini Queso Tocineta</div><div class="d-calc-peso">165 g por unidad</div></div><div class="d-qty"><button class="d-qty-btn" onclick="ck('mq',-1)">−</button><input type="number" class="d-qty-num" id="q-mq" value="0" min="0" style="width:52px;height:38px;border:1.5px solid var(--borde);border-radius:8px;text-align:center;font-size:18px;font-weight:700;font-family:inherit;background:white;outline:none;color:var(--texto)" oninput="syncInput(this,'mq')"><button class="d-qty-btn" onclick="ck('mq',1)">+</button></div></div>
 <div class="d-calc-item"><div class="d-calc-info"><div class="d-calc-name">Queso Tocineta</div><div class="d-calc-peso">330 g por unidad</div></div><div class="d-qty"><button class="d-qty-btn" onclick="ck('qt',-1)">−</button><input type="number" class="d-qty-num" id="q-qt" value="0" min="0" style="width:52px;height:38px;border:1.5px solid var(--borde);border-radius:8px;text-align:center;font-size:18px;font-weight:700;font-family:inherit;background:white;outline:none;color:var(--texto)" oninput="syncInput(this,'qt')"><button class="d-qty-btn" onclick="ck('qt',1)">+</button></div></div>
@@ -191,11 +193,11 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 
-const PRD={ca:{n:'Cachito',g:105},mj:{n:'Mini Jamón',g:145},ja:{n:'Jamón',g:550},mq:{n:'Mini Queso Tocineta',g:165},qt:{n:'Queso Tocineta',g:330}};
+const PRD={ca:{n:'Cachito',g:105},mj:{n:'Mini Jamón',g:145},jm:{n:'Jamón Mediano',g:400},ja:{n:'Jamón',g:550},mq:{n:'Mini Queso Tocineta',g:165},qt:{n:'Queso Tocineta',g:330}};
 const RCK=[{n:'Harina Super Pan Verde',g:300,p:30.0,t:'m'},{n:'Harina Super Pan 2',g:300,p:30.0,t:'m'},{n:'Azúcar',g:72,p:7.2,t:'m'},{n:'Leche en polvo industrial',g:12,p:1.2,t:'m'},{n:'Huevo en polvo',g:11,p:1.1,t:'m'},{n:'Sal',g:9,p:0.9,t:'m'},{n:'Levadura instantánea',g:4,p:0.4,t:'m'},{n:'Mejorador Magimix',g:3,p:0.3,t:'m'},{n:'Agua',g:227,p:22.7,t:'a'},{n:'Manteca Gold',g:30,p:3.0,t:'a'},{n:'Margarina Cordobesa',g:30,p:3.0,t:'a'},{n:'Esencia mantequilla',g:2.96,p:0.3,t:'a'}];
 const ESPCK=['esencia'];
 const T2_NAMES=["Agua", "Manteca Gold", "Margarina Cordobesa", "Esencia mantequilla"];
-let qck={ca:0,mj:0,ja:0,mq:0,qt:0};
+let qck={ca:0,mj:0,jm:0,ja:0,mq:0,qt:0};
 function ck(k,d){var el=document.getElementById('q-'+k);qck[k]=Math.max(0,(parseInt(el.value)||0)+d);el.value=qck[k];renderCK();}
 function syncInput(el,key){qck[key]=Math.max(0,parseInt(el.value)||0);renderCK();}
 function fmtCK(n,v){if(ESPCK.some(e=>n.toLowerCase().includes(e)))return v.toFixed(2);return v>=10?Math.round(v).toString():(Math.round(v*10)/10).toString();}

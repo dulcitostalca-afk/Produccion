@@ -36,6 +36,11 @@ Eibar y se anota acá con fecha y motivo):
   1 decimal y la calculadora por kilos muestra el total con su decimal. Motivo: "Se agrega
   Propianato 0,8 g/kg para alargar la vida útil" (Eibar, mismo cambio que en Cenzo v5).
   El mismo día se sumó **Pan Hot Dog Brioche** (Harina Verde 352 → 351; Cenzo v4).
+- **2026-11-26 — Jamón Mediano en Masa Cachito.** Se agregó el producto "Jamón Mediano"
+  (400 g de masa cruda, 1 ud) en `ficha_calc_cachito.html`: tabla de pesos y calculadora
+  por unidades (clave `jm`, entre Mini Jamón y Jamón), subtítulo y etiqueta "6 productos".
+  La receta base de la masa no cambió. Motivo: Eibar pidió sumar este producto nuevo
+  (commit `de88cfe`).
 
 Antes de esta regla, las fichas se iban a migrar todas juntas y las recetas nuevas se
 seguían cargando acá; eso quedó superado. Lo que sigue de este archivo describe cómo
